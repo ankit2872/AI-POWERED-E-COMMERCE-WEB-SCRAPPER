@@ -89,4 +89,4 @@ RUN_MYSQL_TESTS=1 python -m unittest discover -s tests -v
 
 In PowerShell, set `$env:RUN_MYSQL_TESTS = "1"` first, then run `python -m unittest discover -s tests -v`.
 
-Original project by [Anshul Chandra](https://github.com/anshulapi).
+

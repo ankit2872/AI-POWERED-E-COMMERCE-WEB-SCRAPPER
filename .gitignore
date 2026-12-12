@@ -1,0 +1,9 @@
+venv/
+.venv/
+.env
+data/*.db
+__pycache__/
+*.pyc
+debug_page.html
+debug.py
+.DS_Store

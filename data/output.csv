@@ -1,0 +1,41 @@
+id,url,title,price,rating,availability,scraped_at
+36,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html,A Light in the Attic,51.77,3.0,In stock (22 available),2026-04-09T14:08:45.331006
+37,https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html,Tipping the Velvet,53.74,1.0,In stock (20 available),2026-04-09T14:08:45.331006
+38,https://books.toscrape.com/catalogue/soumission_998/index.html,Soumission,50.1,1.0,In stock (20 available),2026-04-09T14:08:45.331006
+39,https://books.toscrape.com/catalogue/sharp-objects_997/index.html,Sharp Objects,47.82,4.0,In stock (20 available),2026-04-09T14:08:45.331006
+40,https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html,Sapiens: A Brief History of Humankind,54.23,5.0,In stock (20 available),2026-04-09T14:08:45.331006
+31,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html,A Light in the Attic,51.77,3.0,In stock (22 available),2026-04-09T14:06:15.769095
+32,https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html,Tipping the Velvet,53.74,1.0,In stock (20 available),2026-04-09T14:06:15.769095
+33,https://books.toscrape.com/catalogue/soumission_998/index.html,Soumission,50.1,1.0,In stock (20 available),2026-04-09T14:06:15.769095
+34,https://books.toscrape.com/catalogue/sharp-objects_997/index.html,Sharp Objects,47.82,4.0,In stock (20 available),2026-04-09T14:06:15.769095
+35,https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html,Sapiens: A Brief History of Humankind,54.23,5.0,In stock (20 available),2026-04-09T14:06:15.769095
+26,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html,A Light in the Attic,51.77,3.0,In stock (22 available),2026-04-09T14:04:40.062268
+27,https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html,Tipping the Velvet,53.74,1.0,In stock (20 available),2026-04-09T14:04:40.062268
+28,https://books.toscrape.com/catalogue/soumission_998/index.html,Soumission,50.1,1.0,In stock (20 available),2026-04-09T14:04:40.062268
+29,https://books.toscrape.com/catalogue/sharp-objects_997/index.html,Sharp Objects,47.82,4.0,In stock (20 available),2026-04-09T14:04:40.062268
+30,https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html,Sapiens: A Brief History of Humankind,54.23,5.0,In stock (20 available),2026-04-09T14:04:40.062268
+21,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html,A Light in the Attic,51.77,3.0,In stock (22 available),2026-04-09T14:01:37.167044
+22,https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html,Tipping the Velvet,53.74,1.0,In stock (20 available),2026-04-09T14:01:37.167044
+23,https://books.toscrape.com/catalogue/soumission_998/index.html,Soumission,50.1,1.0,In stock (20 available),2026-04-09T14:01:37.167044
+24,https://books.toscrape.com/catalogue/sharp-objects_997/index.html,Sharp Objects,47.82,4.0,In stock (20 available),2026-04-09T14:01:37.167044
+25,https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html,Sapiens: A Brief History of Humankind,54.23,5.0,In stock (20 available),2026-04-09T14:01:37.167044
+16,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html,A Light in the Attic,51.77,3.0,In stock (22 available),2026-04-09T13:56:48.847779
+17,https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html,Tipping the Velvet,53.74,1.0,In stock (20 available),2026-04-09T13:56:48.847779
+18,https://books.toscrape.com/catalogue/soumission_998/index.html,Soumission,50.1,1.0,In stock (20 available),2026-04-09T13:56:48.847779
+19,https://books.toscrape.com/catalogue/sharp-objects_997/index.html,Sharp Objects,47.82,4.0,In stock (20 available),2026-04-09T13:56:48.847779
+20,https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html,Sapiens: A Brief History of Humankind,54.23,5.0,In stock (20 available),2026-04-09T13:56:48.847779
+11,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html,A Light in the Attic,51.77,3.0,In stock (22 available),2026-04-09T13:54:42.665033
+12,https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html,Tipping the Velvet,53.74,1.0,In stock (20 available),2026-04-09T13:54:42.665033
+13,https://books.toscrape.com/catalogue/soumission_998/index.html,Soumission,50.1,1.0,In stock (20 available),2026-04-09T13:54:42.665033
+14,https://books.toscrape.com/catalogue/sharp-objects_997/index.html,Sharp Objects,47.82,4.0,In stock (20 available),2026-04-09T13:54:42.665033
+15,https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html,Sapiens: A Brief History of Humankind,54.23,5.0,In stock (20 available),2026-04-09T13:54:42.665033
+6,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html,A Light in the Attic,51.77,3.0,In stock (22 available),2026-04-09T13:50:00.525677
+7,https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html,Tipping the Velvet,53.74,1.0,In stock (20 available),2026-04-09T13:50:00.525677
+8,https://books.toscrape.com/catalogue/soumission_998/index.html,Soumission,50.1,1.0,In stock (20 available),2026-04-09T13:50:00.525677
+9,https://books.toscrape.com/catalogue/sharp-objects_997/index.html,Sharp Objects,47.82,4.0,In stock (20 available),2026-04-09T13:50:00.525677
+10,https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html,Sapiens: A Brief History of Humankind,54.23,5.0,In stock (20 available),2026-04-09T13:50:00.525677
+1,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html,A Light in the Attic,51.77,3.0,In stock (22 available),2026-04-09T13:46:52.314518
+2,https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html,Tipping the Velvet,53.74,1.0,In stock (20 available),2026-04-09T13:46:52.314518
+3,https://books.toscrape.com/catalogue/soumission_998/index.html,Soumission,50.1,1.0,In stock (20 available),2026-04-09T13:46:52.314518
+4,https://books.toscrape.com/catalogue/sharp-objects_997/index.html,Sharp Objects,47.82,4.0,In stock (20 available),2026-04-09T13:46:52.314518
+5,https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html,Sapiens: A Brief History of Humankind,54.23,5.0,In stock (20 available),2026-04-09T13:46:52.314518
